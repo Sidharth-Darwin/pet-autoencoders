@@ -19,8 +19,6 @@ A controlled comparison of four autoencoders (CAE, DAE, VAE and β-VAE) on the O
 | `results/64px_vector/` | The same for the flat-vector models, on the same test images |
 | `results/extra/` | Pooled-probe and β-comparison results |
 
-Model weights (`*.pt`) are stored with Git LFS.
-
 ## Setup
 
 ```bash
